@@ -1,4 +1,3 @@
-cat > .vercelignore <<'EOF'
 venv/
 .venv/
 __pycache__/
@@ -9,4 +8,3 @@ best.pt
 frontend/
 .git/
 .ipynb_checkpoints/
-EOF
