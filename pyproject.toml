@@ -1,7 +1,8 @@
 [project]
 name = "railway-yolo-final"
 version = "0.1.0"
-description = "Add your description here"
-readme = "README.md"
-requires-python = ">=3.9"
-dependencies = []
+description = "YOLO-based Railway Track Defect Detection API"
+requires-python = ">=3.12"
+
+[tool.vercel]
+entrypoint = "backend.main:app"

@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+last.pt
+*.pkl
+frontend/
+.git/
+.ipynb_checkpoints/
