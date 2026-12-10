@@ -4,7 +4,7 @@ from PIL import Image
 import io
 from collections import Counter
 
-API_URL = "http://127.0.0.1:8000"
+API_URL = "https://railway-defect-yolo.onrender.com"
 
 CLASSES = [
     "Cracks",
