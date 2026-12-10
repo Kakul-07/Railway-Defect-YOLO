@@ -1,16 +1,8 @@
 [project]
-name = "railway-yolo-final"
-version = "0.1.0"
-description = "YOLO-based Railway Track Defect Detection API"
-requires-python = ">=3.12"
-dependencies = [
-    "fastapi",
-    "uvicorn",
-    "python-multipart",
-    "pillow",
-    "ultralytics",
-    "opencv-python-headless"
-]
+name = “railway-yolo-final”
+version = “0.1.0”
+description = “YOLO-based Railway Track Defect Detection API”
+requires-python = “>=3.12”
 
 [tool.vercel]
-entrypoint = "backend.main:app"
+entrypoint = “backend.main:app”
