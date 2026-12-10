@@ -1,9 +1,12 @@
+cat > .vercelignore <<'EOF'
 venv/
 .venv/
 __pycache__/
 *.pyc
 last.pt
+best.pt
 *.pkl
 frontend/
 .git/
 .ipynb_checkpoints/
+EOF
