@@ -4,6 +4,7 @@ import io
 from fastapi import FastAPI, File, UploadFile, HTTPException
 from fastapi.responses import StreamingResponse
 from PIL import Image
+from matplotlib import image
 from ultralytics import YOLO
 
 
@@ -139,13 +140,13 @@ async def predict_image(
 
     contents = await file.read()
     image = process_image(contents)
-
     results = model.predict(
-        source=image,
-        conf=conf,
-        imgsz=640,
-        verbose=False
-    )
+    source=image,
+    conf=conf,
+    imgsz=640,
+    device="cpu",
+    verbose=False
+)
 
     result = results[0]
 
